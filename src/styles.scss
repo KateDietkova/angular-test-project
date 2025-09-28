@@ -1,0 +1,23 @@
+@import 'app/features/incidents/pages/incident-map-page/map';
+
+:root {
+  --active: #d900ff;
+  --severity-low: #4caf50;
+  --severity-medium: #ff9800;
+  --severity-high: #f44336;
+}
+
+html,
+body {
+  height: 100%;
+  min-width: 1050px;
+}
+
+body {
+  margin: 0;
+  font-family: Roboto, 'Helvetica Neue', sans-serif;
+}
+
+ul {
+  list-style: none;
+}

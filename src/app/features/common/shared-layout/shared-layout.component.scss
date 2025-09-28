@@ -1,0 +1,22 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.header {
+  height: 64px;
+}
+
+.inner-content-container {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.footer {
+  height: 40px;
+  text-align: center;
+  line-height: 40px;
+  background: #e0e0e0;
+}

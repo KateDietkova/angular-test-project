@@ -1,0 +1,41 @@
+.incident-card {
+  padding: 16px;
+}
+
+mat-card-header {
+  mat-card-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+  }
+
+  mat-card-subtitle {
+    font-size: 0.9rem;
+    color: gray;
+  }
+}
+
+mat-card-content {
+  p {
+    font-size: 1rem;
+    margin-bottom: 8px;
+
+    strong {
+      font-weight: 600;
+    }
+
+    .low-severity {
+      color: green;
+      font-weight: 600;
+    }
+
+    .medium-severity {
+      color: orange;
+      font-weight: 600;
+    }
+
+    .high-severity {
+      color: red;
+      font-weight: 600;
+    }
+  }
+}
