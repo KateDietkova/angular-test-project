@@ -1,0 +1,14 @@
+<main class="incident-details-container">
+  @if (loadingService.loading$ | async) {
+    <ngx-skeleton-loader
+      count="6"
+      appearance="line"
+      [theme]="{ height: '40px', 'margin-bottom': '12px', 'border-radius': '4px' }"
+    ></ngx-skeleton-loader>
+  } @else {
+    <button mat-stroked-button color="primary" (click)="backClicked()" class="back-btn">
+      <mat-icon>arrow_back</mat-icon> Back
+    </button>
+    <app-incident-card [incidentSig]="incidentSig"></app-incident-card>
+  }
+</main>

@@ -1,0 +1,9 @@
+<div class="layout">
+  <aside class="sidebar">
+    <app-filters (filtersChange)="onFiltersChange($event)"></app-filters>
+  </aside>
+
+  <main class="content">
+    <ng-content select="[main]"></ng-content>
+  </main>
+</div>

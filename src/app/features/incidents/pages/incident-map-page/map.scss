@@ -1,0 +1,43 @@
+.leaflet-legend {
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font:
+    12px/1.3 system-ui,
+    -apple-system,
+    Segoe UI,
+    Roboto,
+    sans-serif;
+}
+.leaflet-legend h4 {
+  margin: 0 0 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.leaflet-legend ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.leaflet-legend li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 4px 0;
+}
+.leaflet-legend img {
+  width: 16px;
+  height: 26px;
+  object-fit: contain;
+}
+
+.incident-popup .popup {
+  font:
+    13px/1.4 system-ui,
+    sans-serif;
+}
+.incident-popup h4 {
+  margin: 0 0 6px;
+  font-size: 14px;
+}

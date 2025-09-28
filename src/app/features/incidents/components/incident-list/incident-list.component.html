@@ -1,0 +1,52 @@
+<div class="incident-table-container">
+  <table mat-table [dataSource]="listService.dataSource" matSort class="mat-elevation-z8">
+    <ng-container matColumnDef="id">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header class="col-id">ID</th>
+      <td mat-cell *matCellDef="let incident" class="col-id">{{ incident.id }}</td>
+    </ng-container>
+
+    <ng-container matColumnDef="title">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header class="col-title">Title</th>
+      <td mat-cell *matCellDef="let incident" class="col-title">
+        <button mat-button [routerLink]="['/incidents', incident.id]">
+          {{ incident.title }}
+        </button>
+      </td>
+    </ng-container>
+
+    <ng-container matColumnDef="category">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header class="col-category">Category</th>
+      <td mat-cell *matCellDef="let incident" class="col-category">
+        <mat-chip>{{ incident.category }}</mat-chip>
+      </td>
+    </ng-container>
+
+    <ng-container matColumnDef="severity">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header class="col-severity">Severity</th>
+      <td mat-cell *matCellDef="let incident" class="col-severity">
+        <mat-chip>
+          {{ incident.severity }}
+        </mat-chip>
+      </td>
+    </ng-container>
+
+    <ng-container matColumnDef="createdAt">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header class="col-created">Created At</th>
+      <td mat-cell *matCellDef="let incident" class="col-created">
+        {{ incident.createdAt | date: 'short' }}
+      </td>
+    </ng-container>
+
+    <ng-container matColumnDef="location">
+      <th mat-header-cell *matHeaderCellDef class="col-location">Location</th>
+      <td mat-cell *matCellDef="let incident" class="col-location">
+        {{ incident.location.lat }} {{ incident.location.lng }}
+      </td>
+    </ng-container>
+
+    <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+    <tr mat-row *matRowDef="let row; columns: displayedColumns"></tr>
+  </table>
+
+  <mat-paginator [pageSizeOptions]="[5, 10, 25]" showFirstLastButtons></mat-paginator>
+</div>

@@ -1,0 +1,21 @@
+<app-shared-layout-inner>
+  <div main>
+    <app-search-field
+      [searchTermInitial]="filtersService.searchTerm$ | async"
+      [disabled]="loading"
+      (searchChange)="onSearchChange($event)"
+    ></app-search-field>
+
+    @if (loading) {
+      <ngx-skeleton-loader
+        count="8"
+        appearance="line"
+        [theme]="{ height: '40px', 'margin-bottom': '8px' }"
+      ></ngx-skeleton-loader>
+    } @else if (incidents.length === 0) {
+      <app-not-found title="Not found incidents"></app-not-found>
+    } @else {
+      <app-incident-list [incidents]="incidents"></app-incident-list>
+    }
+  </div>
+</app-shared-layout-inner>

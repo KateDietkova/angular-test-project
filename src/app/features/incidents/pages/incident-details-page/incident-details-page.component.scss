@@ -1,0 +1,15 @@
+.incident-details-container {
+  max-width: 800px;
+  margin: 24px auto;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  .back-btn {
+    align-self: start;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+}

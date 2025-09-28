@@ -1,0 +1,13 @@
+:host {
+  display: flex;
+  margin-left: auto;
+}
+
+.nav-list {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-list-link.active {
+  color: var(--active);
+}
